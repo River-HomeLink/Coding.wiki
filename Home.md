@@ -1,4 +1,4 @@
 # Intro to Coding
-- [Course Syllabus]
-- [Learning Targets]
-- [Class Resources]
+- [[Course Syllabus]]
+- [[Learning Targets]]
+- [[Class Resources]]
