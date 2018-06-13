@@ -4,6 +4,10 @@
 * [What to Code](#what-to-code-inspiration)
 
 # Where to Code (IDEs)
+### All-in-one
+* https://codehs.com
+* https://www.khanacademy.org/computing
+* https://code.org
 ### p5.js
 * https://www.openprocessing.org/
 * https://codepen.io/
