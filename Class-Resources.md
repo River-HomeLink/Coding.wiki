@@ -1,3 +1,8 @@
+# Table of Contents
+* [Where to Code](#where-to-code-ides)
+* [How to Code](#how-to-code-references)
+* [What to Code](#what-to-code-inspiration)
+
 # Where to Code (IDEs)
 ### p5.js
 * https://www.openprocessing.org/
