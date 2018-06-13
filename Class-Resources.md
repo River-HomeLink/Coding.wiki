@@ -3,7 +3,7 @@
 * [How to Code](#how-to-code-references)
 * [What to Code](#what-to-code-inspiration)
 
-# Where to Code (IDEs)
+## Where to Code (IDEs)
 ### All-in-one
 * https://codehs.com
 * https://www.khanacademy.org/computing
@@ -24,7 +24,7 @@
 ### Apps
 * http://www.appinventor.org/
 
-# How to Code (References)
+## How to Code (References)
 ### JavaScript
 * General JavaScript
   * http://jsforcats.com/
@@ -41,7 +41,7 @@
 * https://create.arduino.cc/plans/chrome-app
 ### Apps
 
-# What to Code (Inspiration)
+## What to Code (Inspiration)
 ## Code
 * https://github.com/terkelg/awesome-creative-coding
 ## Art
