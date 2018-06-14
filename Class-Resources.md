@@ -1,7 +1,7 @@
 # Table of Contents
-> * [Where to Code](#where-to-code-ides)
-> * [How to Code](#how-to-code-references)
-> * [What to Code](#what-to-code-inspiration)
+> 1. [Where to Code](#where-to-code-ides)
+> 2. [How to Code](#how-to-code-references)
+> 3. [What to Code](#what-to-code-inspiration)
 
 ## Where to Code (IDEs)
 > ### All-in-one
