@@ -39,6 +39,7 @@
 >   * https://nycdoe-cs4all.github.io/units/index.html
 > ### Arduino
 > * https://create.arduino.cc/plans/chrome-app
+> * http://www.elegoo.com/download/
 > ### Apps
 
 ## What to Code (Inspiration)
